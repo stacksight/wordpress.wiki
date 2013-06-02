@@ -1,4 +1,4 @@
-**Welcome to the WordPress History Timeline WIKI!**
+**Welcome to the WordPress ARYO Activity Log WIKI!**
 
 ## API for developers:
 
